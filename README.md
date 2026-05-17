@@ -52,12 +52,14 @@ Python, Pandas, NumPy, yfinance, Scikit-learn (optional), Plotly, Streamlit, Mat
 ---
 
 ## 📸 Screenshots
-Price Chart → shows stock movement over time  
-Moving Averages → trend direction visualization  
-RSI Chart → overbought/oversold detection  
-Signal Output → BUY / SELL / HOLD recommendation  
+Price Chart → shows stock movement over time 
+![alt text](<Screenshot 2026-05-17 082421.png>) 
 
-(Stored in dashboard outputs folder)
+RSI Chart → overbought/oversold detection  
+![alt text](<Screenshot 2026-05-17 082445.png>) 
+
+Signal Output → BUY / SELL / HOLD recommendation  
+![alt text](<Screenshot 2026-05-17 082529.png>)
 
 ---
 
@@ -79,7 +81,7 @@ open http://localhost:8501
 - 🤖 Algorithmic trading research  
 
 ---
-
+## 📁 Project Structure
 Stock-Market-Data-Analyzer/
 │
 ├── data/
@@ -92,7 +94,7 @@ Stock-Market-Data-Analyzer/
 ├── src/
 │   ├── data_loader.py           # fetch stock data (yfinance)
 │   ├── indicators.py           # SMA, RSI, MACD calculations
-│   ├── strategy.py             # BUY/SELL/HOLD logic
+│   ├── strategy.py             # BUY / SELL / HOLD logic
 │   ├── visualization.py        # plotting functions (Plotly/Matplotlib)
 │   └── utils.py                # helper functions (cleaning, conversions)
 │
@@ -105,7 +107,7 @@ Stock-Market-Data-Analyzer/
 │   ├── reports/
 │   │   └── analysis_report.pdf
 │   │
-│   └── signals.csv              # generated buy/sell signals
+│   └── signals.csv
 │
 ├── images/
 │   ├── dashboard_preview.png
