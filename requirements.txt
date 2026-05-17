@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+yfinance
+plotly
+streamlit
+ta
+fastapi
+uvicorn

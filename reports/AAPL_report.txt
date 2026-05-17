@@ -1,0 +1,25 @@
+
+==================================
+STOCK MARKET ANALYSIS REPORT
+==================================
+
+Ticker: AAPL
+
+Date Range:
+2020-01-01 to 2025-01-01
+
+Highest Price: Ticker
+AAPL    258.448802
+dtype: float64
+
+Lowest Price: Ticker
+AAPL    51.3248
+dtype: float64
+
+Volatility:
+0.019955672028635657
+
+Average Daily Return:
+0.001182110564515648
+
+==================================
